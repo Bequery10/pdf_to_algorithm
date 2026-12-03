@@ -1,0 +1,14 @@
+*.pdf
+*.html
+*.png
+*.jpeg
+*.jpg
+processed_pdfs.txt
+/Gemini_related
+/.venv
+.env
+/images
+*.csv
+check_group_accuracy.py
+check_models.py
+
