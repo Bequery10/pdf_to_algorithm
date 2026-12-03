@@ -11,4 +11,4 @@ processed_pdfs.txt
 *.csv
 check_group_accuracy.py
 check_models.py
-
+/__pycache__
